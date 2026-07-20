@@ -1,0 +1,27 @@
+name: CI
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        toolchain: [stable, beta]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions-rust-lang/setup-rust-toolchain@v1
+        with:
+          toolchain: ${{ matrix.toolchain }}
+      - run: cargo build --release --workspace --verbose
+      - run: cargo test --workspace --verbose
+      - run: cargo clippy --workspace -- -D warnings
+        if: matrix.toolchain == 'stable'
+  ci-pass:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - run: echo "All matrix jobs passed"

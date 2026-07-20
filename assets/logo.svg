@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#0f172a" rx="20"/>
+  <rect x="30" y="30" width="140" height="140" fill="#1e293b" stroke="#38bdf8" stroke-width="2" rx="12"/>
+  <text x="100" y="95" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="48" font-weight="bold">cog</text>
+  <text x="100" y="125" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="11">search · rewrite</text>
+  <circle cx="80" cy="158" r="3" fill="#475569"/>
+  <circle cx="92" cy="158" r="3" fill="#475569"/>
+  <circle cx="104" cy="158" r="3" fill="#475569"/>
+</svg>

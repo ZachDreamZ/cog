@@ -1,0 +1,8 @@
+[package]
+name = "cog-query"
+version = "0.1.0"
+edition = "2021"
+description = "Pattern matching engine for cog — parse and match code patterns"
+
+[dependencies]
+cog-core = { path = "../core" }

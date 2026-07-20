@@ -1,0 +1,10 @@
+[package]
+name = "cog"
+version = "0.1.0"
+edition = "2021"
+description = "Code query and transformation CLI tool"
+
+[dependencies]
+cog-core = { path = "../core" }
+cog-query = { path = "../query" }
+cog-transform = { path = "../transform" }

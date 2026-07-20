@@ -1,0 +1,7 @@
+/target
+**/*.rs.bk
+Cargo.lock
+render_arch.py
+render_term.py
+*.pyc
+__pycache__/

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html><head><style>
+body{background:#0f172a;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0;font-family:ui-monospace,SFMono-Regular,'Cascadia Code',monospace}
+.term{background:#0d1117;border-radius:10px;padding:20px 0;box-shadow:0 8px 32px rgba(0,0,0,.5);width:800px;overflow:hidden}
+.term-bar{display:flex;gap:6px;padding:0 16px 14px 16px}
+.term-dot{width:12px;height:12px;border-radius:50%}
+.term-dot.r{background:#ff5f56}
+.term-dot.y{background:#ffbd2e}
+.term-dot.g{background:#27c93f}
+.term-line{display:flex;padding:2px 20px;white-space:pre;line-height:1.6}
+.term-line.prompt .p{color:#38bdf8}
+.term-line.prompt .c{color:#e2e8f0}
+.term-line.output{color:#94a3b8}
+.term-line.output .hl{color:#a78bfa}
+.term-line.output .g{color:#10b981}
+.term-line.output .y{color:#f59e0b}
+.term-line.sep{color:#334155;padding:6px 20px}
+</style></head><body>
+<div class="term">
+  <div class="term-bar">
+    <div class="term-dot r"></div><div class="term-dot y"></div><div class="term-dot g"></div>
+  </div>
+  <div class="term-line prompt"><span class="p">$ </span><span class="c">cog search 'fn :[name:ident]()' src/</span></div>
+  <div class="term-line output">  src/main.rs:12:1: fn main()</div>
+  <div class="term-line output">  src/parser.rs:45:1: fn parse()</div>
+  <div class="term-line output">  src/transform.rs:23:1: fn apply()</div>
+  <div class="term-line sep">──────────────────────────────────────────</div>
+  <div class="term-line prompt"><span class="p">$ </span><span class="c">cog rewrite 'old_api(:[args])' 'new_api(:[args])' src/</span></div>
+  <div class="term-line output">  src/api.rs: 3 replacement(s)</div>
+  <div class="term-line output">  src/client.rs: 1 replacement(s)</div>
+  <div class="term-line output">  2 file(s), 4 replacement(s)</div>
+  <div class="term-line sep">──────────────────────────────────────────</div>
+  <div class="term-line prompt"><span class="p">$ </span><span class="c">cog stats 'await :[expr]' src/ --by-file</span></div>
+  <div class="term-line output">  Pattern: await :[expr]</div>
+  <div class="term-line output">  Total matches: 23</div>
+  <div class="term-line output">  Files with matches: 7</div>
+  <div class="term-line output">  By file (top matches):</div>
+  <div class="term-line output">    12  src/network.rs</div>
+  <div class="term-line output">     5  src/db.rs</div>
+  <div class="term-line output">     3  src/cache.rs</div>
+</div></body></html>

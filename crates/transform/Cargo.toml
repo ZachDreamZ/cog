@@ -1,0 +1,9 @@
+[package]
+name = "cog-transform"
+version = "0.1.0"
+edition = "2021"
+description = "Code transformation engine for cog — rewrite matched patterns with hole substitution"
+
+[dependencies]
+cog-core = { path = "../core" }
+cog-query = { path = "../query" }
