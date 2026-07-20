@@ -20,16 +20,9 @@
 
 **cog** is a fast, intuitive code search and transformation tool that understands code structure without needing a full parser. Use `:[holes]` to match variable parts — like grep with superpowers and codemod-level rewrite.
 
-```bash
-# Find all function definitions
-cog search 'fn :[name:ident]()' src/
-
-# Rename an API across the entire codebase
-cog rewrite 'old_api(:[args])' 'new_api(:[args])' src/
-
-# Count usages of async patterns
-cog stats 'await :[expr]' src/ --by-file
-```
+<p align="center">
+  <img src="assets/terminal-preview.png" width="700" alt="cog terminal preview"/>
+</p>
 
 ---
 
